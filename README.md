@@ -17,4 +17,8 @@
 #OUTPUT
 
 PDF Report Generated: student_report.pdf
+
 [student_report.pdf](https://github.com/user-attachments/files/21582811/student_report.pdf)
+
+<img width="538" height="763" alt="Image" src="https://github.com/user-attachments/assets/ac843790-47ce-48e2-86b5-db578ce851bb" />
+
